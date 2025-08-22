@@ -1,1 +1,55 @@
-node_modules
+~# Dependencies
+node_modules/
+vendor/
+bower_components/
+
+# Build outputs
+dist/
+build/
+public/build/
+*.min.js
+*.min.css
+
+# Server files
+uploads/
+storage/
+*.sqlite
+*.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+config.local.json
+
+# Logs
+logs/
+*.log
+
+# Cache
+.cache/
+.tmp/
+.sass-cache/
+
+# IDE/Editors
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Package managers
+package-lock.json
+yarn.lock
+composer.lock
+
+# Testing
+coverage/
+.nyc_output/
+phpunit.xml
+  
